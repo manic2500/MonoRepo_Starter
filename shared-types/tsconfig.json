@@ -5,7 +5,8 @@
     "outDir": "dist",
     "rootDir": "src",
     "strict": true,
-    "module": "ESNext",
+    "moduleResolution": "nodenext",
+    "module": "nodenext",
     "target": "ESNext"
   },
   "include": [

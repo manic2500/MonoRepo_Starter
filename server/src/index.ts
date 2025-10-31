@@ -1,10 +1,36 @@
-import { User } from "@common/shared-types";
+import express, { Request, Response } from "express";
+import { User } from "@common/shared-types"; // ✅ from your shared package
+import userRoutes from "./features/user/routes/user.routes";
 
-const user: User = {
-    id: "1",
-    name: "mani",
-    email: "manik@mail.com",
-    address: "kanagam"
-}
+import dotenv from "dotenv";
+dotenv.config();
 
-console.log(user.email);
+
+const app = express();
+const PORT = process.env.PORT || 3001;
+
+// Middleware
+app.use(express.json());
+
+// Example route
+app.get("/", (req: Request, res: Response) => {
+    const user: User = {
+        id: "1",
+        name: "Mani",
+        email: "mani@mail.com"
+    };
+
+    res.json({
+        message: "Server is running 🚀",
+        user
+    });
+});
+
+
+
+app.use("/users", userRoutes);
+
+// Start server
+app.listen(PORT, () => {
+    console.log(`Server running at http://localhost:${PORT}`);
+});

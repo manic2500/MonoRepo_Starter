@@ -3,9 +3,13 @@
   "version": "1.0.0",
   "main": "",
   "scripts": {
-    "build": "tsc"
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "clean": "rimraf dist",
+    "prepare": "npm run build"
   },
   "devDependencies": {
+    "rimraf": "^6.1.0",
     "typescript": "^5.9.3"
   },
   "types": "dist/index.d.ts",

@@ -1,0 +1,12 @@
+{
+  "name": "demo-workspace",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "shared-types",
+    "server"
+  ],
+  "scripts": {
+    "build": "npm run --workspaces build"
+  }
+}
