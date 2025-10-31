@@ -1,0 +1,15 @@
+{
+  "name": "@common/shared-types",
+  "version": "1.0.0",
+  "main": "",
+  "scripts": {
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  },
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ]
+}
