@@ -1,4 +1,5 @@
 import express, { Request, Response } from "express";
+import cors from 'cors'
 import { User } from "@common/shared-types"; // ✅ from your shared package
 import userRoutes from "./features/user/routes/user.routes";
 
@@ -8,6 +9,9 @@ dotenv.config();
 
 const app = express();
 const PORT = process.env.PORT || 3001;
+
+// CORS
+app.use(cors())
 
 // Middleware
 app.use(express.json());
